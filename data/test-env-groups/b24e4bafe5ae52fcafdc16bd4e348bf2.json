@@ -1,0 +1,1 @@
+{"id":"b24e4bafe5ae52fcafdc16bd4e348bf2","fullName":"showcase/known-issue-warning.spec.ts:7:7","name":"should demonstrate how a broken test (warning) looks in the report @regression @showcase","status":"broken","testResultsByEnv":{"default":"3629248ce1fe9b614b1666c4ec5736a4"}}

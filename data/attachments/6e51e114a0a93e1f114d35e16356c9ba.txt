@@ -1,0 +1,39 @@
+2026-02-23 20:00:18.933	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 20:00:28.347	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	{
+  file: '.\\tests\\issues\\ticket-lifecycle.spec.ts',
+  titlePath: 
+   [
+     'issues\\ticket-lifecycle.spec.ts',
+     'Ticket Lifecycle',
+     'should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues' 
+   ] 
+} Test started
+2026-02-23 20:00:28.363	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	{
+  title: 'Lifecycle 1771876828363' 
+} Step 1: Creating issue
+2026-02-23 20:00:28.364	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'Lifecycle 1771876828363' 
+} Creating work item
+2026-02-23 20:00:28.364	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 20:00:33.213	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 20:00:33.776	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-143/' 
+} Issue created
+2026-02-23 20:00:44.612	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	Step 2: Transitioning to Todo
+2026-02-23 20:00:44.613	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'Todo' 
+} Changing issue state
+2026-02-23 20:00:45.164	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	Step 3: Transitioning to In Progress
+2026-02-23 20:00:45.164	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'In Progress' 
+} Changing issue state
+2026-02-23 20:00:45.622	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	Step 4: Transitioning to Done
+2026-02-23 20:00:45.622	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'Done' 
+} Changing issue state
+2026-02-23 20:00:46.233	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	Issue lifecycle completed: Backlog → Todo → In Progress → Done
+2026-02-23 20:00:46.236	INFO	[qa-auto-ts-pw-demo:should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues]	{
+  status: 'passed',
+  duration: '38278ms',
+  retry: 0 
+} Test finished

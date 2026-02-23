@@ -1,0 +1,15 @@
+2026-02-23 19:53:02.030	INFO	[qa-auto-ts-pw-demo:should display the login form @smoke @auth]	{
+  file: '.\\tests\\auth\\login.spec.ts',
+  titlePath: 
+   [
+     'auth\\login.spec.ts',
+     'Authentication',
+     'should display the login form @smoke @auth' 
+   ] 
+} Test started
+2026-02-23 19:53:02.112	INFO	[qa-auto-ts-pw-demo:should display the login form @smoke @auth]	Verifying login form is visible
+2026-02-23 19:53:05.003	INFO	[qa-auto-ts-pw-demo:should display the login form @smoke @auth]	{
+  status: 'passed',
+  duration: '4444ms',
+  retry: 0 
+} Test finished

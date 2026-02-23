@@ -1,0 +1,14 @@
+{
+  "testUser": {
+    "email": "test_user@plane.local",
+    "password": "Tr0ub4dor&3xplorer!",
+    "displayName": "Test User",
+    "workspaceName": "Test Workspace"
+  },
+  "adminUser": {
+    "email": "admin@plane.local",
+    "password": "Admin@123!",
+    "displayName": "Admin",
+    "workspaceName": "Test Workspace"
+  }
+}

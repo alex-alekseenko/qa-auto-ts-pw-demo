@@ -1,0 +1,27 @@
+2026-02-23 19:59:44.853	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:59:53.392	INFO	[qa-auto-ts-pw-demo:should create a new work item @smoke @issues]	{
+  file: '.\\tests\\issues\\ticket-lifecycle.spec.ts',
+  titlePath: 
+   [
+     'issues\\ticket-lifecycle.spec.ts',
+     'Ticket Lifecycle',
+     'should create a new work item @smoke @issues' 
+   ] 
+} Test started
+2026-02-23 19:59:53.405	INFO	[qa-auto-ts-pw-demo:should create a new work item @smoke @issues]	{
+  title: 'Test Issue 1771876793405' 
+} Creating a new work item
+2026-02-23 19:59:53.406	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'Test Issue 1771876793405' 
+} Creating work item
+2026-02-23 19:59:53.407	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 19:59:57.209	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 19:59:57.724	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-142/' 
+} Issue created
+2026-02-23 19:59:57.940	INFO	[qa-auto-ts-pw-demo:should create a new work item @smoke @issues]	Verifying work item was created
+2026-02-23 20:00:07.438	INFO	[qa-auto-ts-pw-demo:should create a new work item @smoke @issues]	{
+  status: 'passed',
+  duration: '33035ms',
+  retry: 0 
+} Test finished

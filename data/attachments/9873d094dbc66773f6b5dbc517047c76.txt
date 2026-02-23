@@ -1,0 +1,43 @@
+2026-02-23 19:55:54.787	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:56:03.987	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	{
+  file: '.\\tests\\board\\drag-and-drop.spec.ts',
+  titlePath: 
+   [
+     'board\\drag-and-drop.spec.ts',
+     'Board Drag and Drop',
+     'should drag issue to Cancelled column @regression @board @dnd' 
+   ] 
+} Test started
+2026-02-23 19:56:04.000	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	{
+  title: 'DnD Cancel 1771876564000' 
+} Creating issue for cancel via drag
+2026-02-23 19:56:04.000	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'DnD Cancel 1771876564000' 
+} Creating work item
+2026-02-23 19:56:04.001	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 19:56:08.210	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 19:56:08.704	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-139/' 
+} Issue created
+2026-02-23 19:56:08.978	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	Setting issue status to Todo for board visibility
+2026-02-23 19:56:17.456	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'Todo' 
+} Changing issue state
+2026-02-23 19:56:18.553	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:56:27.367	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	Switching to board view
+2026-02-23 19:56:27.368	INFO	[qa-auto-ts-pw-demo:BoardPage]	Switching to board view
+2026-02-23 19:56:33.287	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Cancel 1771876564000',
+  attempt: 6 
+} Card found after scrolling
+2026-02-23 19:56:33.333	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	Dragging issue to Cancelled
+2026-02-23 19:56:33.333	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Cancel 1771876564000',
+  targetColumnStatus: 'Cancelled' 
+} Dragging issue to column
+2026-02-23 19:56:35.951	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	Issue cancelled via drag and drop
+2026-02-23 19:56:35.952	INFO	[qa-auto-ts-pw-demo:should drag issue to Cancelled column @regression @board @dnd]	{
+  status: 'passed',
+  duration: '52639ms',
+  retry: 0 
+} Test finished

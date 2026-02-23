@@ -1,0 +1,43 @@
+2026-02-23 19:56:49.772	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:57:00.397	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	{
+  file: '.\\tests\\board\\drag-and-drop.spec.ts',
+  titlePath: 
+   [
+     'board\\drag-and-drop.spec.ts',
+     'Board Drag and Drop',
+     'should preserve issue data after drag and drop @regression @board @dnd' 
+   ] 
+} Test started
+2026-02-23 19:57:00.413	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	{
+  title: 'DnD Integrity 1771876620412' 
+} Creating issue for data integrity test
+2026-02-23 19:57:00.413	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'DnD Integrity 1771876620412' 
+} Creating work item
+2026-02-23 19:57:00.414	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 19:57:04.784	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 19:57:05.319	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-140/' 
+} Issue created
+2026-02-23 19:57:05.471	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	Setting issue status to Todo for board visibility
+2026-02-23 19:57:14.993	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'Todo' 
+} Changing issue state
+2026-02-23 19:57:16.591	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:57:26.049	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	Switching to board view
+2026-02-23 19:57:26.050	INFO	[qa-auto-ts-pw-demo:BoardPage]	Switching to board view
+2026-02-23 19:57:33.378	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Integrity 1771876620412',
+  attempt: 6 
+} Card found after scrolling
+2026-02-23 19:57:33.438	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	Dragging issue to In Progress
+2026-02-23 19:57:33.439	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Integrity 1771876620412',
+  targetColumnStatus: 'In Progress' 
+} Dragging issue to column
+2026-02-23 19:57:36.139	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	Opening issue to verify data integrity
+2026-02-23 19:57:51.335	INFO	[qa-auto-ts-pw-demo:should preserve issue data after drag and drop @regression @board @dnd]	{
+  status: 'failed',
+  duration: '74732ms',
+  retry: 0 
+} Test finished

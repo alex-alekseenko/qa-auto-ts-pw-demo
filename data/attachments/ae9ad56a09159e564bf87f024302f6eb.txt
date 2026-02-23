@@ -1,0 +1,15 @@
+2026-02-23 20:01:54.873	INFO	[qa-auto-ts-pw-demo:should navigate to profile settings @regression]	{
+  file: '.\\tests\\settings\\profile.spec.ts',
+  titlePath: 
+   [
+     'settings\\profile.spec.ts',
+     'User Profile Settings',
+     'should navigate to profile settings @regression' 
+   ] 
+} Test started
+2026-02-23 20:01:54.882	INFO	[qa-auto-ts-pw-demo:should navigate to profile settings @regression]	Navigating to profile settings
+2026-02-23 20:01:56.436	INFO	[qa-auto-ts-pw-demo:should navigate to profile settings @regression]	{
+  status: 'passed',
+  duration: '1891ms',
+  retry: 0 
+} Test finished

@@ -1,0 +1,1 @@
+{"name":"Allure Report","stats":{"total":18,"retries":3,"failed":2,"passed":15,"broken":1},"status":"failed","duration":486305,"createdAt":1771876977026,"plugin":"Awesome","newTests":[],"flakyTests":[],"retryTests":[],"meta":{"reportId":"d799df63-585e-4f79-bb64-8c212e08642d","singleFile":false,"withTestResultsLinks":true},"pullRequestHref":"","jobHref":""}

@@ -1,0 +1,21 @@
+2026-02-23 19:53:17.707	INFO	[qa-auto-ts-pw-demo:should login successfully with valid credentials @smoke @auth]	{
+  file: '.\\tests\\auth\\login.spec.ts',
+  titlePath: 
+   [
+     'auth\\login.spec.ts',
+     'Authentication',
+     'should login successfully with valid credentials @smoke @auth' 
+   ] 
+} Test started
+2026-02-23 19:53:17.722	INFO	[qa-auto-ts-pw-demo:should login successfully with valid credentials @smoke @auth]	Logging in with test user credentials
+2026-02-23 19:53:17.723	INFO	[qa-auto-ts-pw-demo:LoginPage]	{
+  email: 'test_user@plane.local' 
+} Logging in
+2026-02-23 19:53:29.883	INFO	[qa-auto-ts-pw-demo:should login successfully with valid credentials @smoke @auth]	{
+  url: 'http://localhost:3000/test-workspace/' 
+} Login successful
+2026-02-23 19:53:29.885	INFO	[qa-auto-ts-pw-demo:should login successfully with valid credentials @smoke @auth]	{
+  status: 'passed',
+  duration: '13711ms',
+  retry: 0 
+} Test finished

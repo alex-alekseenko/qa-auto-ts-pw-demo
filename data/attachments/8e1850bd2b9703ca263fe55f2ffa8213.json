@@ -1,0 +1,137 @@
+[
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T20:02:11.728Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.809Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.830Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.833Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.834Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.834Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T20:02:11.834Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T20:02:11.845Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T20:02:12.030Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T20:02:12.032Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T20:02:12.035Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T20:02:12.035Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T20:02:12.035Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 401 (Unauthorized)",
+    "timestamp": "2026-02-23T20:02:16.026Z"
+  }
+]

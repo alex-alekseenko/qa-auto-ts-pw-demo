@@ -1,0 +1,18 @@
+2026-02-23 20:02:39.236	INFO	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	{
+  file: '.\\tests\\showcase\\known-issue-warning.spec.ts',
+  titlePath: 
+   [
+     'showcase\\known-issue-warning.spec.ts',
+     'Showcase: Known Issue (Broken/Warning)',
+     'should demonstrate how a broken test (warning) looks in the report @regression @showcase' 
+   ] 
+} Test started
+2026-02-23 20:02:39.312	INFO	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	Navigating to login page
+2026-02-23 20:02:40.987	INFO	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	Verifying login form is present
+2026-02-23 20:02:44.486	INFO	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	Simulating a broken scenario — waiting for an element that will never appear
+2026-02-23 20:02:44.487	WARN	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	This test is EXPECTED to time out — it exists only for report showcase purposes
+2026-02-23 20:02:54.141	INFO	[qa-auto-ts-pw-demo:should demonstrate how a broken test (warning) looks in the report @regression @showcase]	{
+  status: 'timedOut',
+  duration: '15004ms',
+  retry: 1 
+} Test finished

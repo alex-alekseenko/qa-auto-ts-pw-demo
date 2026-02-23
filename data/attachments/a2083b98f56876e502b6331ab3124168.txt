@@ -1,0 +1,16 @@
+2026-02-23 19:59:23.535	INFO	[qa-auto-ts-pw-demo:should display workspace dashboard after login @smoke]	{
+  file: '.\\tests\\dashboard\\overview.spec.ts',
+  titlePath: 
+   [
+     'dashboard\\overview.spec.ts',
+     'Dashboard',
+     'should display workspace dashboard after login @smoke' 
+   ] 
+} Test started
+2026-02-23 19:59:23.618	INFO	[qa-auto-ts-pw-demo:should display workspace dashboard after login @smoke]	Navigating to dashboard
+2026-02-23 19:59:31.834	INFO	[qa-auto-ts-pw-demo:should display workspace dashboard after login @smoke]	Verifying page loaded
+2026-02-23 19:59:32.344	INFO	[qa-auto-ts-pw-demo:should display workspace dashboard after login @smoke]	{
+  status: 'passed',
+  duration: '9152ms',
+  retry: 0 
+} Test finished

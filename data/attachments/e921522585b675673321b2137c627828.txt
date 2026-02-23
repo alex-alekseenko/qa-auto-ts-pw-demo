@@ -1,0 +1,31 @@
+2026-02-23 20:01:32.036	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 20:01:40.613	INFO	[qa-auto-ts-pw-demo:should change issue priority @regression @issues]	{
+  file: '.\\tests\\issues\\ticket-lifecycle.spec.ts',
+  titlePath: 
+   [
+     'issues\\ticket-lifecycle.spec.ts',
+     'Ticket Lifecycle',
+     'should change issue priority @regression @issues' 
+   ] 
+} Test started
+2026-02-23 20:01:40.631	INFO	[qa-auto-ts-pw-demo:should change issue priority @regression @issues]	{
+  title: 'Priority 1771876900631' 
+} Creating issue to test priority change
+2026-02-23 20:01:40.631	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'Priority 1771876900631' 
+} Creating work item
+2026-02-23 20:01:40.632	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 20:01:43.800	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 20:01:44.384	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-145/' 
+} Issue created
+2026-02-23 20:01:52.307	INFO	[qa-auto-ts-pw-demo:should change issue priority @regression @issues]	Changing priority to Urgent
+2026-02-23 20:01:52.307	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  priority: 'Urgent' 
+} Changing issue priority
+2026-02-23 20:01:53.777	INFO	[qa-auto-ts-pw-demo:should change issue priority @regression @issues]	Priority changed successfully
+2026-02-23 20:01:53.779	INFO	[qa-auto-ts-pw-demo:should change issue priority @regression @issues]	{
+  status: 'passed',
+  duration: '32429ms',
+  retry: 0 
+} Test finished

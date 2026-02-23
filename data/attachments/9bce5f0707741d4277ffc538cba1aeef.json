@@ -1,0 +1,2327 @@
+[
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/styles/globals.css",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/entry.client.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@id/__x00__virtual:react-router/inject-hmr-runtime",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/root.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@id/__x00__virtual:react-router/browser-manifest",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@id/__x00__virtual:react-router/hmr-runtime",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-router.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@vite/client",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/compat/next/script.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/constants/dist/index.mjs",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/favicon/favicon-16x16.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/favicon/favicon-32x32.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/icons/icon-180x180.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/favicon/favicon.ico?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/icons/icon-512x512.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/og-image.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/styles/globals.css?url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/error/index.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/common/logo-spinner.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/provider.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/index.css",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource+material-symbols-rounded@5.2.30/node_modules/@fontsource/material-symbols-rounded/index.css",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource+ibm-plex-mono@5.2.7/node_modules/@fontsource/ibm-plex-mono/index.css",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/utils/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-DIJWUOYK.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-PLDDJCW6.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/vite@7.1.11_@types+node@22._55c403c220754fe32063e204862bbe9f/node_modules/vite/dist/client/env.mjs",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/types/dist/index.mjs",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/use-app-router.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/error/dev.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/images/logo-spinner-dark.gif?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/error/prod.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/images/logo-spinner-light.gif?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/polyfills/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/store-context.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/toast/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@sentry_react-router.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/date-fns.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/clsx.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/date-fns_differenceInCalendarDays.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/remark-stringify.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/unified.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/tailwind-merge.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/rehype-remark.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/lodash-es.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/remark-gfm.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/rehype-parse.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/compat/next/navigation.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/banner/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/button/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/card/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/instance/maintenance-mode-dark.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/uuid.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/icons/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chroma-js.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/layouts/default-layout/index.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/instance/maintenance-mode-light.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-EGRHWZRV.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-BLGNMR6T.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/core-SJCRK7RK.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/sanitize-html.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CS55y57L.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-BejK8czA.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-Cyw-rlGz.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-Dl5vz2rd.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/mobx.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react_jsx-runtime.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/root.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/intl-messageformat.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/icon-wrapper-DICSmd0D.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/close-icon-CixvqMEY.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@base-ui-components_react_toast.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/classname-CGwMw9t9.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/lucide-react.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-SIU35MPB.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-XNCUOKIU.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-YUXYN756.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-4WXF3MVT.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-K4LCJ7SI.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-C5PE53I7.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-LQ3J2F2E.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-SFPKET4H.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-IICSIV4J.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/compat/next/helper.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-O2CJJLON.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-CFI22VSZ.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/utils-D4TPpwH7.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/placement-5lr8_EF6.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/button-Dg_dPYJ2.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/card-BUQNKohG.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/chevron-left-E3hjEvLk.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-EFKZWWQW.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/icons-DTVN1l9V.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-J6PZDJJZ.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/timeline/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-JXLQJLHJ.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-GCHVG4SI.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-WMQ3B64T.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/root.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-EW6IMKD7.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-VSCCOZEK.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-OMH62MJB.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-AY5KFHKW.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-54CLNZO3.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-6W7LLZSN.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-BDUVKRIV.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-XAHAYKLF.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-PSAVIY73.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/class-variance-authority.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-4VBO4B53.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/timeline/issues-timeline.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/timeline/modules-timeline.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/timeline/base-timeline.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/analytics.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/command-palette.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/shared-state/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/power-k.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/state.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/workspace/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/cycle_filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/dashboard.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/global-view.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/editor/asset.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/cycle.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/estimates/project-estimate.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/instance.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/root.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/label.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/multiple_select.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/module_filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/module.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/project/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/notifications/workspace-notifications.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/router.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/inbox/project-inbox.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/sticky/sticky.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/theme.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/pages/project-page.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/favorite.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/user/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/project-view.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/mobx-utils.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/gantt-chart/data/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/gantt-chart/views/helpers.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/base-command-palette.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/analytics.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/base-power-k.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/state.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/workspace/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/dashboard.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/workspace.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/file.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/cycle.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/cycle_archive.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/estimate.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/estimates/estimate.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/instance.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/member/project-member.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/workspace/workspace-member.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team-project/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/epic/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team-project/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team-views/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue_kanban_view.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/project/project-publish.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/cycle/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/project/project.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue_calendar_view.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/module/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/workspace/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/inbox/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/profile/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/workspace-notification.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/archived/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/page/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/favorite/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/module.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/module_archive.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/local-storage.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/project/project_filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace-draft/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/inbox/inbox-issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project-views/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/sticky.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/pages/project-page.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/user/permission.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/notifications/notification.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/user.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/auth.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/user/settings.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/user/profile.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/gantt-chart/constants.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/view.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/power-k/core/registry.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project-state.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/workspace/home.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/workspace/api-token.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/issue-details/root.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/api.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/workspace/webhook.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/file-upload.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_archive.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_reaction.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_label.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_activity.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_attachment.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_comment.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/issue_relation.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/work_item_version.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue/workspace_draft.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project-export.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project-publish.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project-member.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/project/project-archive.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/estimates/estimate-point.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/workspace/workspace-member-filters.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/epic/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/services/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/epic/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/project/base-project-member.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team-views/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team-views/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/team/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/cycle/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/cycle/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/module/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/module/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/inbox/inbox-issue.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/profile/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/inbox/intake-work_item_version.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/user/base-permissions.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/profile/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/page/project-page-version.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/workspace/link.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/archived/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/favorite/favorite.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/archived/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace-draft/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project-views/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/page/project-page.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/workspace-draft/filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/project-views/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/root.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/webhook.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/pages/base-page.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/utils.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/member/project/project-member-filters.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/services/issue_filter.service.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/helpers/issue-filter-helper.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/helpers/base-issues.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/axios.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/file-type.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/issue-details/activity.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/attachment.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/comment.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/comment_reaction.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/link.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/subscription.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/relation.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/sub_issues.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/helpers/filter-utils.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/issue/helpers/base-issue.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-HXFA4COH.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/pages/page-editor-info.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/reaction.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/store/pages/extended-base-page.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/helpers/base-issues-utils.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/constants/gantt-chart.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/store/issue/issue-details/sub_issues_filter.store.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-dom_client.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/styles/globals.css",
+    "status": 304
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
+    "status": 304
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/images/logo-spinner-light.gif",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/(home)/layout.tsx?import",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/(home)/page.tsx?import",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/auth-screens/auth-base.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/helpers/authentication.helper.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/wrappers/authentication-wrapper.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/auth-root.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/auth-screens/header.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/auth-screens/footer.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/compat/next/link.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/use-workspace.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/user/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/oauth/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/use-instance.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/auth-banner.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/auth-header.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/form-root.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/core/page-title.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/user/user-user.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/user/user-user-profile.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/user/user-user-settings.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/user/user-permissions.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/terms-and-conditions.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/oauth/core.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/oauth/extended.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/workspace/logo.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/email.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-popper.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/password.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-dom.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/unique-code.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/hooks/dist/index.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@radix-ui_react-scroll-area.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@atlaskit_pragmatic-drag-and-drop_dist_cjs_entry-point_combine__js.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@atlaskit_pragmatic-drag-and-drop-hitbox_dist_cjs_closest-edge__js.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@atlaskit_pragmatic-drag-and-drop_dist_cjs_entry-point_element_adapter__js.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/logos/gitea-logo.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/logos/github-black.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/logos/github-dark.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/logos/gitlab-logo.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/logos/google-logo.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-NKMEMA7H.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/account/auth-forms/forgot-password-popover.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/use-timer.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-GLJR3JQB.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-VZKFQF76.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-ZENIRXPF.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-CRFKBY7N.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-ROU7J7MU.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@base-ui-components_react_tooltip.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-WGDZM37V.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-K5OPVRXO.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-IYYQ2MMG.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/react-color.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-4HFAKCFU.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-CRASLWGE.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-FZNY7PRK.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-EWVSU4N4.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@blueprintjs_popover2.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-IDEIA6GR.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-3KYZB3E4.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-YM2QDEMR.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-HT3JJZSM.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/chunk-GZATMDBF.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/b-progress/AppProgressBar.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-B4OZ8w0Q.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CMGcTIEV.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-rZ0zenag.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-DGudj543.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@bprogress+core@1.3.4/node_modules/@bprogress/core/dist/index.css",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@bprogress_core.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CzKkEpeg.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-BultiH0t.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-5pND4LAG.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-DMCpzj-F.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-MOrkoEAX.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-Cnpv_mNe.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-BPRPMHKs.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-Dm9HUpwD.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-Bd0roeqC.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-yFLvgzda.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-CRT0X4eO.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-B0Qa3Xcn.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CCrfMX37.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-BjpLG2aU.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-sLXbnatD.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-Chkn8fNH.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-B6UA46iH.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-CWAzq9zA.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-DhrXZ6_o.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CxnTRtxv.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-BpFccPuH.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CklVCDxc.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-ClgtD07B.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-f645ffhg.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CHIr8K11.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-ZYu9r19y.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-DqMnyyGl.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-Cl6MaGUK.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-BW9dtRSA.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-D3QtWfzj.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-D2bEfHeX.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-BdWTiqiB.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-DvG6MRgF.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-Duo5fFYo.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-CZAXIR0I.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-BgbWFpNQ.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-DQoLhohB.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CBXLdk-w.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-Dlbm7hrt.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-DOlonZ69.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-qfsjZDoC.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-yosg5cuK.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-DOLshO59.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-B3d2gh-G.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-LiiUwXcz.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-BCoQBMQn.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-CcpqlgMg.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-Df34clIl.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-Bu10H9_N.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-Bc_6XDN0.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-DfNnFrYb.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-DUqUZ6vp.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-C9fzs6uV.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-CuTLMOG7.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-aDxeRBIG.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-DZJTOp0P.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-DRtaSXYH.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-CZqJftv7.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-CoBK059v.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-Bpd0pK5p.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-xg6kaYDg.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-Cj96efiA.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-CwFCdqXs.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-B3onydCx.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-CFB5IwgT.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-DjrdeNYj.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-CZNf64NB.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/editor-C-B3poPk.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/accessibility-88ry8n18.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/empty-state-jpRCtyEX.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-BBws2JNn.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/i18n/dist/translations-D6L4m8ZC.js",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/wrappers/store-wrapper.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/use-app-theme.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/hooks/store/use-router-params.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/lib/wrappers/instance-wrapper.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/instance/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/instance/maintenance-view.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/instance/not-ready-view.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/components/instance/index.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/auth/background-pattern.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/auth/background-pattern-dark.svg?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/app/assets/plane-takeoff.png?import&url",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/ce/components/instance/maintenance-message.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/instances/",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/components/global/chat-support-modal.tsx",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/core/custom-events/chat-support.ts",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:3000/node_modules/.vite/deps/@intercom_messenger-js-sdk.js?v=0c86850f",
+    "status": 200
+  },
+  {
+    "method": "GET",
+    "url": "http://localhost:8000/api/users/me/",
+    "status": 401
+  }
+]

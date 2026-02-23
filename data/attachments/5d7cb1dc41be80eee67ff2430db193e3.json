@@ -1,0 +1,1022 @@
+[
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T19:56:38.062Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.159Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.159Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.160Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.161Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:38.162Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T19:56:38.215Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:38.381Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:56:38.384Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:56:38.384Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T19:56:38.384Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T19:56:38.458Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:56:41.818Z"
+  },
+  {
+    "type": "warning",
+    "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "timestamp": "2026-02-23T19:56:45.992Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.workspaceSlug",
+    "timestamp": "2026-02-23T19:56:47.405Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:47.602Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <button> button \n    at button\n    at AppSidebarButtonItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:67:3)\n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at button\n    at Re (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2896:12)\n    at div\n    at s9 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:1373:22)\n    at Me2 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2883:21)\n    at CustomMenu (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:801:10)\n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:47.613Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:47.899Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:47.903Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:47.937Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:47.938Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s HelpMenuRoot2 HelpMenuRoot2 HelpMenuRoot2 \n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.026Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s UserMenuRoot2 UserMenuRoot2 UserMenuRoot2 \n    at UserMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.033Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s BulkDeleteIssuesModal2 BulkDeleteIssuesModal2 BulkDeleteIssuesModal2 \n    at BulkDeleteIssuesModal2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkItemLevelModals2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectsAppPowerKProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.034Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s CustomizeNavigationDialog2 CustomizeNavigationDialog2 CustomizeNavigationDialog2 \n    at CustomizeNavigationDialog2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at SidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at aside\n    at div\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.045Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s SidebarQuickActions2 SidebarQuickActions2 SidebarQuickActions2 \n    at SidebarQuickActions2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at SidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at aside\n    at div\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.046Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s SidebarItemBase2 SidebarItemBase2 SidebarItemBase2 \n    at SidebarItemBase2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at SidebarItem (http://localhost:3000/ce/components/workspace/sidebar/sidebar-item.tsx:4:3)\n    at div\n    at SidebarMenuItems2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ScrollAreaViewport2 (http://localhost:3000/node_modules/.vite/deps/chunk-KNSABT6O.js?v=0c86850f:332:5)\n    at div\n    at ScrollAreaRoot2 (http://localhost:3000/node_modules/.vite/deps/chunk-KNSABT6O.js?v=0c86850f:100:5)\n    at ScrollArea (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/scrollarea/index.js:12:23)\n    at div\n    at SidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at aside\n    at div\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.056Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s SidebarProjectsList2 SidebarProjectsList2 SidebarProjectsList2 \n    at SidebarProjectsList2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ScrollAreaViewport2 (http://localhost:3000/node_modules/.vite/deps/chunk-KNSABT6O.js?v=0c86850f:332:5)\n    at div\n    at ScrollAreaRoot2 (http://localhost:3000/node_modules/.vite/deps/chunk-KNSABT6O.js?v=0c86850f:100:5)\n    at ScrollArea (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/scrollarea/index.js:12:23)\n    at div\n    at SidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at aside\n    at div\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.060Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s WorkspaceEditionBadge2 WorkspaceEditionBadge2 WorkspaceEditionBadge2 \n    at WorkspaceEditionBadge2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at SidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at aside\n    at div\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.063Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s ExtendedSidebarItem2 ExtendedSidebarItem2 ExtendedSidebarItem2 \n    at ExtendedSidebarItem2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ExtendedSidebarWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ExtendedAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ResizableSidebar (http://localhost:3000/core/components/sidebar/resizable-sidebar.tsx:7:3)\n    at ProjectAppSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.079Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s ExtendedProjectSidebar2 ExtendedProjectSidebar2 ExtendedProjectSidebar2 \n    at ExtendedProjectSidebar2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.090Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s WorkspaceDashboardHeader2 WorkspaceDashboardHeader2 WorkspaceDashboardHeader2 \n    at WorkspaceDashboardHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ExtendedAppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at div\n    at AppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceDashboardPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:48.093Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:56:48.566Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `RecentActivityWidget2`. \n    at RecentIssue2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at div\n    at ContentOverflowWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at RecentActivityWidget2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at DashboardWidgets2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at ContentWrapper$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2749:10)\n    at WorkspaceHomeView2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at ContentWrapper (http://localhost:3000/core/components/core/content-wrapper.tsx:4:3)\n    at WorkspaceDashboardPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:49.364Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: %s: `ref` is not a prop. Trying to access it will result in `undefined` being returned. If you need to access the same value within the child component, you should pass it as a different prop. (https://reactjs.org/link/special-props)%s [object Object] \n    at RecentIssue2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at div\n    at ContentOverflowWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at RecentActivityWidget2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at DashboardWidgets2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at ContentWrapper$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2749:10)\n    at WorkspaceHomeView2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at ContentWrapper (http://localhost:3000/core/components/core/content-wrapper.tsx:4:3)\n    at WorkspaceDashboardPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:49.366Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `RecentActivityWidget2`. \n    at RecentProject (http://localhost:3000/core/components/home/widgets/recents/project.tsx:11:5)\n    at div\n    at div\n    at div\n    at div\n    at ContentOverflowWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at RecentActivityWidget2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at div\n    at DashboardWidgets2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at ContentWrapper$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2749:10)\n    at WorkspaceHomeView2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at ContentWrapper (http://localhost:3000/core/components/core/content-wrapper.tsx:4:3)\n    at WorkspaceDashboardPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:49.412Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T19:56:50.924Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.952Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:56:50.953Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T19:56:50.959Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:51.087Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:56:51.087Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:56:51.087Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T19:56:51.090Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T19:56:51.496Z"
+  },
+  {
+    "type": "warning",
+    "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "timestamp": "2026-02-23T19:56:54.588Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.workspaceSlug",
+    "timestamp": "2026-02-23T19:56:58.612Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.projectId",
+    "timestamp": "2026-02-23T19:56:58.612Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:56:59.216Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:59.474Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <button> button \n    at button\n    at AppSidebarButtonItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:67:3)\n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at button\n    at Re (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2896:12)\n    at div\n    at s9 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:1373:22)\n    at Me2 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2883:21)\n    at CustomMenu (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:801:10)\n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:56:59.480Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:59.596Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:59.596Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:59.601Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:56:59.602Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:00.108Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:00.978Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s WorkItemFiltersToggle2 WorkItemFilterRoot2 WorkItemFilterRoot2 \n    at WorkItemFilterRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkItemFiltersHOC2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLevelWorkItemFiltersHOC2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayoutRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ProjectIssuesPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at ContentWrapper (http://localhost:3000/core/components/core/content-wrapper.tsx:4:3)\n    at ProjectIssuesLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at ProjectAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:01.006Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at CountChip (http://localhost:3000/core/components/common/count-chip.tsx:5:5)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at LeftItem (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:3661:118)\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at Header (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:3647:10)\n    at IssuesHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectIssuesHeader\n    at div\n    at ExtendedAppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at div\n    at AppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectIssuesLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at ProjectAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:02.141Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T19:57:06.904Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.908Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.909Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.909Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.909Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.910Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.910Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.910Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.910Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:06.912Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T19:57:06.921Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:07.030Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:07.031Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:07.032Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T19:57:07.032Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T19:57:07.300Z"
+  },
+  {
+    "type": "warning",
+    "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "timestamp": "2026-02-23T19:57:09.684Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.workspaceSlug",
+    "timestamp": "2026-02-23T19:57:13.445Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:57:14.160Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:14.505Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <button> button \n    at button\n    at AppSidebarButtonItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:67:3)\n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at button\n    at Re (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2896:12)\n    at div\n    at s9 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:1373:22)\n    at Me2 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2883:21)\n    at CustomMenu (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:801:10)\n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:14.506Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:14.629Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:14.629Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:14.629Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:14.629Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:16.116Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T19:57:17.863Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.878Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.878Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.879Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:17.880Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T19:57:17.886Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:17.996Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:17.997Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:17.998Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T19:57:18.000Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T19:57:18.290Z"
+  },
+  {
+    "type": "warning",
+    "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "timestamp": "2026-02-23T19:57:20.714Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.workspaceSlug",
+    "timestamp": "2026-02-23T19:57:24.393Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.projectId",
+    "timestamp": "2026-02-23T19:57:24.393Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:57:24.980Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:25.233Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <button> button \n    at button\n    at AppSidebarButtonItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:67:3)\n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at button\n    at Re (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2896:12)\n    at div\n    at s9 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:1373:22)\n    at Me2 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2883:21)\n    at CustomMenu (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:801:10)\n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:25.242Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:25.345Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:25.345Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:25.359Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:25.360Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:25.897Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Cannot update a component (`%s`) while rendering a different component (`%s`). To locate the bad setState() call inside `%s`, follow the stack trace as described in https://reactjs.org/link/setstate-in-render%s WorkItemFiltersToggle2 WorkItemFilterRoot2 WorkItemFilterRoot2 \n    at WorkItemFilterRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkItemFiltersHOC2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLevelWorkItemFiltersHOC2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayoutRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at ProjectIssuesPage (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at ContentWrapper (http://localhost:3000/core/components/core/content-wrapper.tsx:4:3)\n    at ProjectIssuesLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at ProjectAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:26.186Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at CountChip (http://localhost:3000/core/components/common/count-chip.tsx:5:5)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at LeftItem (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:3661:118)\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at Header (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:3647:10)\n    at IssuesHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectIssuesHeader\n    at div\n    at ExtendedAppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at Row$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:2729:10)\n    at div\n    at AppHeader2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectIssuesLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at ProjectAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at ProjectLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at div\n    at WorkspaceLayout (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at div\n    at div\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:26.926Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:31.096Z"
+  },
+  {
+    "type": "warning",
+    "text": "The resource http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "timestamp": "2026-02-23T19:57:34.100Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connecting...",
+    "timestamp": "2026-02-23T19:57:37.666Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.isAbsolute\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.673Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.673Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.673Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.674Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.fileURLToPath\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.674Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.674Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.existsSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.674Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"fs\" has been externalized for browser compatibility. Cannot access \"fs.readFileSync\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.675Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.675Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.join\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.675Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.675Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.675Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.dirname\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.relative\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.resolve\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"path\" has been externalized for browser compatibility. Cannot access \"path.sep\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapConsumer\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"source-map-js\" has been externalized for browser compatibility. Cannot access \"source-map-js.SourceMapGenerator\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "warning",
+    "text": "Module \"url\" has been externalized for browser compatibility. Cannot access \"url.pathToFileURL\" in client code. See https://vite.dev/guide/troubleshooting.html#module-externalized-for-browser-compatibility for more details.",
+    "timestamp": "2026-02-23T19:57:37.676Z"
+  },
+  {
+    "type": "info",
+    "text": "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold",
+    "timestamp": "2026-02-23T19:57:37.684Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Expected server HTML to contain a matching <%s> in <%s>.%s div div \n    at div\n    at LogoSpinner (http://localhost:3000/core/components/common/logo-spinner.tsx:10:7)\n    at div\n    at HydrateFallback (http://localhost:3000/app/root.tsx:277:7)\n    at WithHydrateFallbackProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7221:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:37.787Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:37.788Z"
+  },
+  {
+    "type": "error",
+    "text": "Error: Hydration failed because the initial UI does not match what was rendered on the server.\n    at throwOnHydrationMismatch (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9520:17)\n    at tryToClaimNextHydratableInstance (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:9530:15)\n    at updateHostComponent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:14842:13)\n    at beginWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:15983:22)\n    at beginWork$1 (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19806:22)\n    at performUnitOfWork (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19251:20)\n    at workLoopConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19242:13)\n    at renderRootConcurrent (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:19217:15)\n    at performConcurrentWorkOnRoot (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:18728:46)\n    at workLoop (http://localhost:3000/node_modules/.vite/deps/chunk-FYI2AD7M.js?v=0c86850f:197:42)",
+    "timestamp": "2026-02-23T19:57:37.788Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: An error occurred during hydration. The server HTML was replaced with client content in <%s>. #document",
+    "timestamp": "2026-02-23T19:57:37.790Z"
+  },
+  {
+    "type": "debug",
+    "text": "[vite] connected.",
+    "timestamp": "2026-02-23T19:57:38.258Z"
+  },
+  {
+    "type": "warning",
+    "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+    "timestamp": "2026-02-23T19:57:39.872Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: IssueRootStore@31.workspaceSlug",
+    "timestamp": "2026-02-23T19:57:43.897Z"
+  },
+  {
+    "type": "warning",
+    "text": "[MobX] Since strict-mode is enabled, changing (observed) observable values without using an action is not allowed. Tried to modify: WorkspaceRootStore@9.loader",
+    "timestamp": "2026-02-23T19:57:44.598Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?%s%s \n\nCheck the render method of `TooltipTrigger`. \n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at TooltipTrigger2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:258:5)\n    at TooltipRoot (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:93:5)\n    at FloatingDelayGroup (http://localhost:3000/node_modules/.vite/deps/chunk-C5O2YDVM.js?v=0c86850f:663:5)\n    at TooltipProvider2 (http://localhost:3000/node_modules/.vite/deps/chunk-WZAXVMFI.js?v=0c86850f:513:5)\n    at Tooltip$1 (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/propel/dist/tooltip-DlTfF5ba.js:14:10)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:44.902Z"
+  },
+  {
+    "type": "error",
+    "text": "Warning: validateDOMNesting(...): %s cannot appear as a descendant of <%s>.%s <button> button \n    at button\n    at AppSidebarButtonItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:67:3)\n    at AppSidebarItem (http://localhost:3000/core/components/sidebar/sidebar-item.tsx:86:3)\n    at button\n    at Re (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2896:12)\n    at div\n    at s9 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:1373:22)\n    at Me2 (http://localhost:3000/node_modules/.vite/deps/@headlessui_react.js?v=0c86850f:2883:21)\n    at CustomMenu (http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/packages/ui/dist/index.js:801:10)\n    at HelpMenuRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at div\n    at TopNavigationRoot2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at div\n    at WorkspaceContentWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AppRailVisibilityProvider2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceAuthWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at AuthenticationWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at WorkspaceLayout (http://localhost:3000/app/(all)/[workspaceSlug]/layout.tsx?import:12:13)\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at AppLayout\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at Outlet (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6960:26)\n    at main\n    at div\n    at SWRConfig (http://localhost:3000/node_modules/.vite/deps/swr.js?v=0c86850f:424:11)\n    at Suspense\n    at InstanceWrapper2 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreWrapper (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at TranslationProvider$1 (http://localhost:3000/node_modules/.vite/deps/mobx-react.js?v=0c86850f:290:12)\n    at StoreProvider (http://localhost:3000/core/lib/store-context.tsx:14:3)\n    at AppProvider (http://localhost:3000/app/provider.tsx:31:5)\n    at Root\n    at WithComponentProps2 (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:7202:19)\n    at V (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:44:25)\n    at J (http://localhost:3000/node_modules/.vite/deps/next-themes.js?v=0c86850f:42:18)\n    at body\n    at html\n    at Layout (http://localhost:3000/app/root.tsx:66:3)\n    at RenderedRoute (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6185:26)\n    at RenderErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6095:5)\n    at DataRoutes (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6877:3)\n    at Router (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6969:13)\n    at RouterProvider (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:6646:3)\n    at RouterProvider2\n    at RemixErrorBoundary (http://localhost:3000/node_modules/.vite/deps/chunk-RXAZP5NX.js?v=0c86850f:9949:5)\n    at HydratedRouter (http://localhost:3000/node_modules/.vite/deps/react-router_dom.js?v=0c86850f:187:46)",
+    "timestamp": "2026-02-23T19:57:44.910Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:44.997Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:44.998Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:45.006Z"
+  },
+  {
+    "type": "warning",
+    "text": "Auto scrolling has been attached to an element that appears not to be scrollable {element: div, overflowX: visible, overflowY: visible}",
+    "timestamp": "2026-02-23T19:57:45.006Z"
+  },
+  {
+    "type": "error",
+    "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+    "timestamp": "2026-02-23T19:57:46.211Z"
+  },
+  {
+    "type": "warning",
+    "text": "The resource http://localhost:3000/@fs/C:/Users/Aleksey/work/evencap/plane/node_modules/.pnpm/@fontsource-variable+inter@5.2.8/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally.",
+    "timestamp": "2026-02-23T19:57:49.445Z"
+  }
+]

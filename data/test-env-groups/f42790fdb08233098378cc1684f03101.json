@@ -1,0 +1,1 @@
+{"id":"f42790fdb08233098378cc1684f03101","fullName":"issues/ticket-lifecycle.spec.ts:35:7","name":"should transition issue through full lifecycle: Backlog → Todo → In Progress → Done @regression @issues","status":"passed","testResultsByEnv":{"default":"af7e917e5bb36291834b14cbb561e573"}}

@@ -1,0 +1,19 @@
+2026-02-23 19:53:42.559	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:53:52.764	INFO	[qa-auto-ts-pw-demo:should display board view with Kanban columns @smoke @board]	{
+  file: '.\\tests\\board\\drag-and-drop.spec.ts',
+  titlePath: 
+   [
+     'board\\drag-and-drop.spec.ts',
+     'Board Drag and Drop',
+     'should display board view with Kanban columns @smoke @board' 
+   ] 
+} Test started
+2026-02-23 19:53:52.784	INFO	[qa-auto-ts-pw-demo:should display board view with Kanban columns @smoke @board]	Switching to board view
+2026-02-23 19:53:52.785	INFO	[qa-auto-ts-pw-demo:BoardPage]	Switching to board view
+2026-02-23 19:53:55.568	INFO	[qa-auto-ts-pw-demo:should display board view with Kanban columns @smoke @board]	Verifying board columns are visible
+2026-02-23 19:53:55.631	INFO	[qa-auto-ts-pw-demo:should display board view with Kanban columns @smoke @board]	Board view displayed successfully
+2026-02-23 19:53:55.632	INFO	[qa-auto-ts-pw-demo:should display board view with Kanban columns @smoke @board]	{
+  status: 'passed',
+  duration: '23875ms',
+  retry: 0 
+} Test finished

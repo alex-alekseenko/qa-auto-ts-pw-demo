@@ -1,0 +1,44 @@
+2026-02-23 19:54:07.550	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:54:16.182	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	{
+  file: '.\\tests\\board\\drag-and-drop.spec.ts',
+  titlePath: 
+   [
+     'board\\drag-and-drop.spec.ts',
+     'Board Drag and Drop',
+     'should drag issue to In Progress @regression @board @dnd' 
+   ] 
+} Test started
+2026-02-23 19:54:16.199	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	{
+  title: 'DnD Progress 1771876456198' 
+} Creating issue for drag and drop
+2026-02-23 19:54:16.199	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  title: 'DnD Progress 1771876456198' 
+} Creating work item
+2026-02-23 19:54:16.200	INFO	[qa-auto-ts-pw-demo:IssuePage]	Opening create work item dialog
+2026-02-23 19:54:20.233	INFO	[qa-auto-ts-pw-demo:IssuePage]	Saving work item
+2026-02-23 19:54:20.713	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  browsePath: '/test-workspace/browse/TESTW-137/' 
+} Issue created
+2026-02-23 19:54:21.039	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	Setting issue status to Todo for board visibility
+2026-02-23 19:54:29.194	INFO	[qa-auto-ts-pw-demo:IssuePage]	{
+  targetState: 'Todo' 
+} Changing issue state
+2026-02-23 19:54:31.082	INFO	[qa-auto-ts-pw-demo:IssuePage]	Navigating to Work Items
+2026-02-23 19:54:39.920	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	Switching to board view
+2026-02-23 19:54:39.920	INFO	[qa-auto-ts-pw-demo:BoardPage]	Switching to board view
+2026-02-23 19:54:42.090	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	Scrolling to find issue card on board
+2026-02-23 19:54:45.189	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Progress 1771876456198',
+  attempt: 6 
+} Card found after scrolling
+2026-02-23 19:54:45.232	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	Dragging issue to In Progress
+2026-02-23 19:54:45.233	INFO	[qa-auto-ts-pw-demo:BoardPage]	{
+  issueTitle: 'DnD Progress 1771876456198',
+  targetColumnStatus: 'In Progress' 
+} Dragging issue to column
+2026-02-23 19:54:47.897	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	Issue moved via drag and drop
+2026-02-23 19:54:47.898	INFO	[qa-auto-ts-pw-demo:should drag issue to In Progress @regression @board @dnd]	{
+  status: 'passed',
+  duration: '51899ms',
+  retry: 0 
+} Test finished

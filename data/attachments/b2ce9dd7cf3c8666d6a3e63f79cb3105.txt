@@ -1,0 +1,18 @@
+2026-02-23 19:53:07.186	INFO	[qa-auto-ts-pw-demo:should show error on invalid credentials @regression @auth]	{
+  file: '.\\tests\\auth\\login.spec.ts',
+  titlePath: 
+   [
+     'auth\\login.spec.ts',
+     'Authentication',
+     'should show error on invalid credentials @regression @auth' 
+   ] 
+} Test started
+2026-02-23 19:53:07.200	INFO	[qa-auto-ts-pw-demo:should show error on invalid credentials @regression @auth]	Attempting login with invalid credentials
+2026-02-23 19:53:07.200	INFO	[qa-auto-ts-pw-demo:LoginPage]	{
+  email: 'test_user@plane.local' 
+} Logging in
+2026-02-23 19:53:15.756	INFO	[qa-auto-ts-pw-demo:should show error on invalid credentials @regression @auth]	{
+  status: 'passed',
+  duration: '10224ms',
+  retry: 0 
+} Test finished

@@ -1,0 +1,16 @@
+2026-02-23 20:02:10.156	INFO	[qa-auto-ts-pw-demo:should demonstrate how a failed assertion looks in the report @regression @showcase]	{
+  file: '.\\tests\\showcase\\deliberate-failure.spec.ts',
+  titlePath: 
+   [
+     'showcase\\deliberate-failure.spec.ts',
+     'Showcase: Deliberate Failure',
+     'should demonstrate how a failed assertion looks in the report @regression @showcase' 
+   ] 
+} Test started
+2026-02-23 20:02:10.268	INFO	[qa-auto-ts-pw-demo:should demonstrate how a failed assertion looks in the report @regression @showcase]	Navigating to login page
+2026-02-23 20:02:11.949	INFO	[qa-auto-ts-pw-demo:should demonstrate how a failed assertion looks in the report @regression @showcase]	Verifying login form is present
+2026-02-23 20:02:17.057	INFO	[qa-auto-ts-pw-demo:should demonstrate how a failed assertion looks in the report @regression @showcase]	{
+  status: 'failed',
+  duration: '7048ms',
+  retry: 1 
+} Test finished

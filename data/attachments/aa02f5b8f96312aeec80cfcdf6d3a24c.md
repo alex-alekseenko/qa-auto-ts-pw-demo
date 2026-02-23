@@ -1,0 +1,42 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic:
+    - region "Notifications"
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+        - generic [ref=e16]:
+          - generic [ref=e17]: New to Plane?
+          - link "Sign up" [ref=e18] [cursor=pointer]:
+            - /url: /sign-up/
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]: Work in all dimensions.
+          - generic [ref=e23]: Welcome back to Plane.
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - text: Email
+            - textbox "Email" [active] [ref=e27]:
+              - /placeholder: name@company.com
+          - button "Continue" [disabled]
+        - paragraph [ref=e29]:
+          - text: By signing in, you understand and agree to our
+          - link "Terms of Service" [ref=e30] [cursor=pointer]:
+            - /url: https://plane.so/legals/terms-and-conditions/
+          - text: and
+          - link "Privacy Policy" [ref=e31] [cursor=pointer]:
+            - /url: https://plane.so/legals/privacy-policy/
+          - text: .
+      - generic [ref=e32]:
+        - generic [ref=e33]: Join 10,000+ teams building with Plane
+        - generic [ref=e34]:
+          - img [ref=e36]
+          - img [ref=e40]
+          - img [ref=e43]
+          - img [ref=e52]
+```
