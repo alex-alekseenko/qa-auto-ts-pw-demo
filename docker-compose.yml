@@ -1,0 +1,18 @@
+services:
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: qa-auto-ts-pw-demo:latest
+    init: true
+    ipc: host
+    shm_size: '2gb'
+    environment:
+      - CI=true
+      - TEST_ENV=${TEST_ENV:-local}
+    volumes:
+      - ./allure-results:/app/allure-results
+      - ./test-results:/app/test-results
+      - ./playwright-report:/app/playwright-report
+    extra_hosts:
+      - 'host.docker.internal:host-gateway'

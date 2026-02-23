@@ -1,0 +1,15 @@
+{
+  "_comment": "Copy to users.json and fill in real credentials. This file is safe to commit.",
+  "testUser": {
+    "email": "test_user@your-instance.local",
+    "password": "changeme",
+    "displayName": "Test User",
+    "workspaceName": "Test Workspace"
+  },
+  "adminUser": {
+    "email": "admin@your-instance.local",
+    "password": "changeme",
+    "displayName": "Admin",
+    "workspaceName": "Test Workspace"
+  }
+}

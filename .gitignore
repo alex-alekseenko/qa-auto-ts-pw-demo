@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.auth/
+
+# Allure
+allure-results/
+allure-report/
+
+# Environment / secrets
+.env
+config/environments.yaml
+
+# Test data (generated)
+data/users.json
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / tools
+.claude/
+.playwright-mcp/

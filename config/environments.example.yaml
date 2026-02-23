@@ -1,0 +1,20 @@
+# Environment configuration — copy to environments.yaml and fill in real values
+# Usage: cp config/environments.example.yaml config/environments.yaml
+
+local:
+  base_url: http://localhost:3000
+  api_url: http://localhost:3000/api
+  test_username: test_user@plane.local
+  test_password: changeme
+
+staging:
+  base_url: https://staging.example.com
+  api_url: https://staging.example.com/api
+  test_username: staging_user@example.com
+  test_password: changeme
+
+production:
+  base_url: https://app.example.com
+  api_url: https://app.example.com/api
+  test_username: prod_test@example.com
+  test_password: changeme

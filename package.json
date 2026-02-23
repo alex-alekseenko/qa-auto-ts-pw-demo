@@ -1,0 +1,65 @@
+{
+  "name": "qa-auto-ts-pw-demo",
+  "version": "1.0.0",
+  "description": "Production-grade Playwright + TypeScript E2E automation framework",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "clean": "rimraf allure-results allure-report test-results",
+    "pretest": "npm run clean && tsc --noEmit",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:ci": "CI=true npx playwright test",
+    "test:staging": "TEST_ENV=staging npx playwright test",
+    "test:shard": "npx playwright test --shard=1/4",
+    "pretest:run": "npm run clean && tsc --noEmit",
+    "test:run": "npx tsx scripts/run-tests.ts",
+    "report:html": "npx playwright show-report",
+    "report:allure": "npx allure generate -o allure-report && npx allure open allure-report",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "types:check": "tsc --noEmit",
+    "docker:build": "docker build -t qa-auto-ts-pw-demo:latest .",
+    "docker:test": "docker compose up --build --abort-on-container-exit",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "allure": "^3.1.0",
+    "allure-js-commons": "^3.4.0",
+    "allure-playwright": "^3.4.0",
+    "commander": "^14.0.3",
+    "eslint": "^9.0.0",
+    "eslint-plugin-playwright": "^2.7.0",
+    "husky": "^9.0.0",
+    "jiti": "^2.6.1",
+    "js-yaml": "^4.1.1",
+    "lint-staged": "^15.0.0",
+    "prettier": "^3.4.0",
+    "rimraf": "^6.1.3",
+    "tslog": "^4.10.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0",
+    "zod": "^3.23.0"
+  },
+  "lint-staged": {
+    "*.ts": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,yml,yaml}": [
+      "prettier --write"
+    ]
+  }
+}
